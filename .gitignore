@@ -1,0 +1,55 @@
+# Local data, backups and credentials
+/data/
+/logs/
+/backups/
+/themes/
+config.json
+config.json.bak
+config.json.tmp
+config.json.bak.tmp
+config.json.corrupt.*
+config_*.json
+*.log
+*.log.*
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.lnk
+*.url
+
+# Python tools and build output
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+/build/
+/dist/
+
+# Windows and editor files
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Local release scratch, environment tooling and diagnostics
+/.local/
+/artifacts/
+/reports/
+/release-assets/
+/wheelhouse/
+*.exe
+*.msi
+*.zip
+*.zip.sha256
+*.dmp
+*.stackdump
+.ipynb_checkpoints/
+.git-credentials
